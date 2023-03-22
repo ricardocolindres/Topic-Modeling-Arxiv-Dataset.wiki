@@ -1,1 +1,0 @@
-![](https://github.com/ricardocolindres/Topic-Modeling-Arxiv-Dataset/blob/main/cluster_umap_kmeans_labels.png)
